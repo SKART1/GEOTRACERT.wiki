@@ -62,15 +62,16 @@ DocBook - это просто набор тегов. По принципу ра�
 <li> Запустить команду "./configure". Внимательно читать лог. Если лезут ошибки - искать в гугле как их решить. Большиснтво решитсья sudo apt-get install *** </li>
 <li> Make </li>
 <li> Install </li>
-7).
+</ol>
 
 
 <B><I>WINDOWS:</B></I> Т.к. у плагинна pretty-print версии Geany под Windows проблемы с распознаванием тэгов-инструкций (со знаком ?) предлагаю, а лучше сказать <B>обязываю</B> использовать Notepad++ с интерсным плагином "XML Tools", который помимо того что умеет выстовлять знаки переноса, так еще и умеет проверять соответвие документа определенной схеме.
 <I>Установка:</I> 
-1). Скачать [файл](http://notepad-plus-plus.org/download/v6.4.5.html). 
-2). Установить. 
-3). Плагины-> Plugin Manager-> Show Plugin Manage. В списке ищем плагин XML tools.
-
+<ol>
+<li> Скачать [файл](http://notepad-plus-plus.org/download/v6.4.5.html). </li>
+<li> Установить. </li>
+<li> Плагины-> Plugin Manager-> Show Plugin Manage. В списке ищем плагин XML tools.</li>
+</ol>
 
 <H4><I><div name="SoftExporting">Как превратить docbook в pdf?</div></I></H4>
 Для создания 
