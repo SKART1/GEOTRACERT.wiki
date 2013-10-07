@@ -73,6 +73,24 @@ DocBook - это просто набор тегов. По принципу ра�
 <li> Плагины-> Plugin Manager-> Show Plugin Manage. В списке ищем плагин XML tools.</li>
 </ol>
 
+<H4><I><div name="SoftExporting">Как превратить docbook в html?</div></I></H4>
+Для создания html документа под Linux потребуется скачать [XSL-скрипты](http://sourceforge.net/projects/docbook/files/docbook-xsl-ns/1.78.0/) для преобразования xml в html (и, возможно, в другие типы файлов). Распакуйте скачанный архив в любую директорию, например, в  
+      `/usr/local/docbook-xsl`  
+Затем убедитесь, что у вас установлен XSLT-процессор (`xsltproc`). Эта утилита и будет выполнять преобразование документа в соответствии с XSL-скриптами. Он доступен так же и под Windows.  
+Теперь осталось только запустить его:  
+      `xsltproc --nonet --stringparam chunker.output.encoding windows-1251 /usr/local/docbook-xsl/html/chunk.xsl article.xml`  
+Ключ `--nonet` запрещает обращение в Интернет за XSL-скриптами. Следующий ключ задаёт кодировку (здесь он нужен, т.к. в документе присутствует кириллица). Далее указывается путь к XSL-скрипту и к нашему xml документу. В результате в текущем каталоге появится html файл.  
+Чтобы не писать каждый раз одни и те же параметры в командной строке, их можно сохранить в файле, который называется XSL-драйвер. Для этого создайте файл `docbook.xsl` со следующим содержимым:  
+      `<?xml version="1.0" encoding="windows-1251"?>`  
+      `<xsl:stylesheet version="1.0"`  
+      `xmlns:xsl="http://www.w3.org/1999/XSL/Transform">`  
+      `<xsl:import href="/usr/local/docbook-xsl/html/chunk.xsl"/>`  
+      `<xsl:param name="chunker.output.encoding" select="'windows-1251'"/>`  
+      `</xsl:stylesheet>`  
+Теперь его можно использовать для вызова `xsltproc`:  
+      `xsltproc --nonet docbook.xsl article.xml`  
+
+
 <H4><I><div name="SoftExporting">Как превратить docbook в pdf?</div></I></H4>
 Для создания 
 
