@@ -107,6 +107,10 @@ DocBook - это просто набор тегов. По принципу ра�
 Теперь его можно использовать для вызова `xsltproc`:  
       `xsltproc --nonet docbook.xsl article.xml`  
 
+Для автоматической нумерации разделов в выходном файле добавьте в XSL-драйвер следующую строку:  
+`<xsl:param name="section.autolabel" select="1"/>`  
+Если автоматическая нумерация разделов включена, то вы можете включить составную нумерацию разделов (номера вложенных разделов будут включать номер вышестоящего раздела):  
+`<xsl:param name="section.label.includes.component.label" select="1"/>`
 
 <H4><a name="pdf"></a><I><div name="SoftExporting">Как превратить docbook в pdf?</div></I></H4>
 Для создания 
