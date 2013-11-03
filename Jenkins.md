@@ -4,3 +4,5 @@
 ![asd](https://wiki.jenkins-ci.org/download/attachments/753667/jenkins-screenshot.png)
 
 Hudson — инструмент непрерывной интеграции, написанный на Java. Запускается в контейнере сервлетов, таких как Apache Tomcat или GlassFish. Поддерживает инструментарий для работы с разными системами контроля версий, включая CVS, Subversion, Mercurial, Git и Clearcase, может собирать проекты Apache Ant и Apache Maven, а также исполнять shell-скрипты и команды Windows.
+
+Для нашего проекта Jenkins развернут по адресу http://91.192.189.93:55555/
