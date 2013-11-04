@@ -72,3 +72,6 @@ socket.onerror = function(error) {
 >         <artifactId>jWebSocketServer</artifactId>
 >         <version>1.0</version>
 >      </dependency>    
+
+Документацию по jWebSocket можно найти здесь:
+http://jwebsocket.org/documentation
